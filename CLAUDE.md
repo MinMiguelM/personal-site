@@ -100,13 +100,17 @@ All colors defined in `styles/main.css` under `:root`:
 
 ### 6. Certifications Section (id: "certifications")
 - **File**: `index.html` lines 221-265
-- **Featured Certifications** (2 items):
+- **Featured Certifications** (3 items):
   - Claude Certified Architect - Foundations
     - Icon: 🏛️
     - Verify URL: `https://verify.skilljar.com/c/m7ks5x7wnpdw`
   - AWS Certified Cloud Practitioner
     - Icon: ☁️
     - Verify URL: `https://www.credly.com/badges/dc1baec5-e8a4-46f9-867b-67a031f5d80a/linked_in_profile`
+  - AWS Certified AI Practitioner
+    - Issuer: Amazon Web Services Training and Certification
+    - Icon: 🤖
+    - Verify URL: `https://www.credly.com/badges/ff5ea497-b3b4-49ab-b8ab-fdcb6504f039`
 - **Supporting Certifications** (3 items):
   - MongoDB for Java Developers
   - Google Cloud Specialization
